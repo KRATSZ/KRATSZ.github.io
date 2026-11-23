@@ -3,147 +3,161 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Gaoyuan / KRATSZ - AI for Biology and Laboratory Automation</title>
-    <meta
-      name="description"
-      content="Gaoyuan / KRATSZ builds AI systems for biology, laboratory automation, protein engineering assessment, and scientific workflows."
-    />
-    <meta name="theme-color" content="#0f5ea8" />
-    <meta property="og:title" content="Gaoyuan / KRATSZ" />
-    <meta
-      property="og:description"
-      content="AI systems for biology and laboratory automation."
-    />
+    <title>Gaoyuan / KRATSZ — execution-aware agents for real lab automation</title>
+    <meta name="description" content="I make AI agents run reliably in the physical lab — simulating first, then running on real liquid-handling robots, with biology as the testbed." />
+    <meta name="theme-color" content="#ffffff" />
+    <meta property="og:title" content="Gaoyuan / KRATSZ — execution-aware agents for real lab automation" />
+    <meta property="og:description" content="I make AI agents run reliably in the physical lab — simulating first, then running on real liquid-handling robots, with biology as the testbed." />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="assets/hero-lab-ai.png" />
+    <meta property="og:url" content="https://kratsz.github.io/" />
+    <meta property="og:image" content="https://kratsz.github.io/assets/hero-lab-ai.png" />
+    <link rel="canonical" href="https://kratsz.github.io/" />
     <link rel="icon" href="assets/avatar.png" />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=20261123" />
+    <script src="script.js?v=20261123" defer></script>
   </head>
   <body>
-    <header class="site-header" aria-label="Primary navigation">
-      <a class="brand" href="#top" aria-label="Gaoyuan homepage">
-        <img src="assets/avatar.png" alt="Gaoyuan avatar" />
-        <span>KRATSZ</span>
-      </a>
-      <nav class="nav-links" aria-label="Sections">
-        <a href="#work" data-i18n="navWork">Work</a>
-        <a href="#focus" data-i18n="navFocus">Focus</a>
-        <a href="#notes" data-i18n="navNotes">Notes</a>
-        <a href="#contact" data-i18n="navContact">Contact</a>
-      </nav>
-      <div class="language-toggle" role="group" aria-label="Language">
-        <button type="button" class="active" data-lang="en">EN</button>
-        <button type="button" data-lang="zh">中文</button>
+    <header class="site-header">
+      <div class="site-width header-inner">
+        <a class="brand" href="#top">
+          <img src="assets/avatar.png" width="36" height="36" alt="" />
+          <span>KRATSZ</span>
+        </a>
+        <nav class="nav-links" aria-label="Sections">
+          <a href="#demo" data-i18n="navDemo">Demo</a>
+          <a href="#work" data-i18n="navWork">Projects</a>
+          <a class="nav-secondary" href="#focus" data-i18n="navFocus">Focus</a>
+          <a href="#papers" data-i18n="navPapers">Papers</a>
+          <a class="nav-secondary" href="#notes" data-i18n="navNotes">Updates</a>
+          <a href="#contact" data-i18n="navContact">Contact</a>
+        </nav>
+        <div class="language-toggle" role="group" aria-label="Language / 语言">
+          <button type="button" aria-pressed="true" data-lang="en" lang="en">EN</button>
+          <button type="button" aria-pressed="false" data-lang="zh" lang="zh-CN">中文</button>
+        </div>
       </div>
     </header>
 
     <main id="top">
-      <section class="hero" aria-label="Introduction">
-        <div class="hero-media" aria-hidden="true"></div>
-        <div class="hero-overlay" aria-hidden="true"></div>
+      <section class="hero site-width" aria-labelledby="hero-title">
         <div class="hero-content">
           <p class="eyebrow" data-i18n="heroEyebrow">Gaoyuan / KRATSZ</p>
-          <h1 data-i18n="heroTitle">
-            I build AI systems for biology and laboratory automation.
-          </h1>
-          <p class="hero-copy" data-i18n="heroCopy">
-            Graduate student at the University of Chinese Academy of Sciences /
-            SIAT, working on AI-assisted protocol generation, protein
-            engineering assessment, and agentic tools for scientific workflows.
-          </p>
-          <div class="hero-actions" aria-label="Primary links">
-            <a class="button primary" href="#work" data-i18n="heroWork">View work</a>
-            <a class="button secondary" href="https://github.com/KRATSZ" data-i18n="heroGithub">GitHub profile</a>
+          <h1 id="hero-title" data-i18n="heroTitle">I make AI agents run reliably in the physical lab.</h1>
+          <p class="hero-copy" data-i18n="heroCopy">I build execution-aware agents that simulate first, then run on real liquid-handling robots — detecting and recovering from failures in the loop. Biology and protein engineering are my testbed.</p>
+          <div class="actions hero-actions">
+            <a class="button primary" href="#demo" data-i18n="heroDemo">Watch the robot recover</a>
+            <a class="button secondary" href="#work" data-i18n="heroWork">Explore projects</a>
           </div>
+          <p class="hero-trust" data-i18n="heroTrust">Nature (co-author) · LabScript-AI 130+★ · First-author work in JCIM and Current Opinion in Biotechnology</p>
         </div>
+        <img class="hero-image" src="assets/hero-lab-ai.webp" width="1360" height="765" alt="" fetchpriority="high" />
       </section>
 
-      <section class="facts-band" aria-label="Profile summary">
-        <div class="section-inner">
-          <dl class="quick-facts">
-            <div>
-              <dt data-i18n="factBaseLabel">Base</dt>
-              <dd data-i18n="factBase">Shenzhen, China</dd>
-            </div>
-            <div>
-              <dt data-i18n="factBridgeLabel">Bridge</dt>
-              <dd data-i18n="factBridge">Biology x AI x automation</dd>
-            </div>
-            <div>
-              <dt data-i18n="factModeLabel">Mode</dt>
-              <dd data-i18n="factMode">Research systems, benchmarks, tools</dd>
-            </div>
-          </dl>
-        </div>
-      </section>
-
-      <section class="section intro-band" aria-label="Positioning">
-        <div class="section-inner intro-grid">
+      <section class="facts-band site-width" aria-label="Profile summary">
+        <dl class="quick-facts">
           <div>
-            <p class="section-kicker" data-i18n="introKicker">Current direction</p>
-            <h2 data-i18n="introTitle">Making scientific workflows easier to design, run, and evaluate.</h2>
+            <dt data-i18n="factBaseLabel">Base</dt>
+            <dd data-i18n="factBase">Shenzhen, China</dd>
           </div>
-          <p data-i18n="introText">
-            My work sits between wet-lab automation and AI agents: turning lab
-            intent into executable protocols, checking whether generated work is
-            actually valid, and building evaluation loops that make scientific
-            automation more reliable.
-          </p>
+          <div>
+            <dt data-i18n="factBridgeLabel">Bridge</dt>
+            <dd data-i18n="factBridge">Biology × AI × automation</dd>
+          </div>
+          <div>
+            <dt data-i18n="factProofLabel">Proof</dt>
+            <dd data-i18n="factProof">Nature co-author · bioRxiv first author</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="intro-band" aria-labelledby="intro-title">
+        <div class="site-width intro-grid">
+          <h2 id="intro-title" data-i18n="introTitle">About me</h2>
+          <p data-i18n="introText">I’m a PhD student at the University of Chinese Academy of Sciences and the Shenzhen Institutes of Advanced Technology (SIAT). My research connects scientific agents, robot execution, and evaluation.</p>
+        </div>
+      </section>
+
+      <section class="section demo-band" id="demo" aria-labelledby="demo-title">
+        <div class="site-width">
+          <div class="section-heading">
+            <p class="section-kicker" data-i18n="demoKicker">Simulation → real machine</p>
+            <h2 id="demo-title" data-i18n="demoTitle">One failure, recovered live.</h2>
+            <p class="section-copy" data-i18n="demoIntro">In this filmed Opentrons Flex comparison, the run stays paused on the left. On the right, LabScript-AI detects the tip-pickup failure, selects a recovery action, and resumes the run.</p>
+          </div>
+          <div class="demo-grid">
+            <figure class="demo-media">
+              <video controls playsinline preload="none" width="960" height="522" poster="assets/live-flex-tip-recovery.webp" aria-labelledby="demo-caption">
+                <source src="assets/live-flex-tip-recovery.mp4" type="video/mp4" />
+                <a href="https://github.com/KRATSZ/LabScript-AI#live-flex-recovery" data-i18n="demoFallback">Watch the recovery recording on GitHub</a>
+              </video>
+              <figcaption id="demo-caption" data-i18n="demoCaption">Tip-pickup failure on the Flex. Left: paused without runtime perception. Right: LabScript-AI detects the failure and recovers.</figcaption>
+            </figure>
+            <div class="demo-steps">
+              <ol>
+                <li>
+                  <strong data-i18n="demoStep1Title">Author &amp; verify</strong>
+                  <p data-i18n="demoStep1Text">Turn natural-language intent into a protocol package and check it with the simulator and validation engine before using hardware.</p>
+                </li>
+                <li>
+                  <strong data-i18n="demoStep2Title">Simulate first</strong>
+                  <p data-i18n="demoStep2Text">Catch labware mismatches, volume overflows, and trajectory errors before execution.</p>
+                </li>
+                <li>
+                  <strong data-i18n="demoStep3Title">Run &amp; recover</strong>
+                  <p data-i18n="demoStep3Text">Track the live run and detect failed commands. Deterministic rules govern recovery, with operator confirmation where required.</p>
+                </li>
+              </ol>
+              <div class="actions demo-actions">
+                <a class="button primary" href="https://labscriptai.cn/" data-i18n="demoTry">Try the web demo</a>
+                <a class="button secondary" href="https://www.biorxiv.org/content/10.1101/2025.09.30.679666v3" data-i18n="demoPreprint">Read the preprint</a>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
       <section class="section" id="work" aria-labelledby="work-title">
-        <div class="section-inner">
+        <div class="site-width">
           <div class="section-heading">
-            <p class="section-kicker" data-i18n="workKicker">Featured projects</p>
-            <h2 id="work-title" data-i18n="workTitle">Selected work with a clear research thread.</h2>
+            <h2 id="work-title" data-i18n="workTitle">Selected projects</h2>
           </div>
           <div class="project-grid">
             <article class="project-card featured">
-              <div class="project-meta">
-                <span data-i18n="projectOneTag">Laboratory automation</span>
-                <span>01</span>
-              </div>
+              <p class="project-tag" data-i18n="p1Tag">Flagship · sim-to-real</p>
               <h3>LabScript-AI</h3>
-              <p data-i18n="projectOneText">
-                AI-assisted generation and evaluation of Opentrons-style lab
-                protocols, focused on turning natural-language experimental
-                intent into safer executable automation.
-              </p>
+              <p class="project-claim" data-i18n="p1Claim">An execution-aware agent harness that authors, simulates, and runs liquid-handling protocols — detecting and recovering from failures on a live Opentrons Flex.</p>
+              <p class="evidence" data-i18n="p1Evidence">130+★ · bioRxiv v3 (first author) · filmed recovery on a real robot</p>
               <div class="project-links">
                 <a href="https://github.com/KRATSZ/LabScript-AI" data-i18n="repoLink">Repository</a>
+                <a href="https://labscriptai.cn/" data-i18n="demoLink">Web demo</a>
+                <a href="https://www.biorxiv.org/content/10.1101/2025.09.30.679666v3" data-i18n="preprintLink">Preprint</a>
               </div>
             </article>
-
             <article class="project-card">
-              <div class="project-meta">
-                <span data-i18n="projectTwoTag">Protein engineering</span>
-                <span>02</span>
+              <p class="project-tag" data-i18n="p2Tag">In progress · digital rehearsal</p>
+              <h3>BioRehearse</h3>
+              <p class="project-claim" data-i18n="p2Claim">An executable digital model that rehearses registered biofoundry plans — typed intent → method graph → schedule → liquid state → 3D replay.</p>
+              <p class="evidence" data-i18n="p2Evidence">1,080 planning outcomes · 96 language requests · CP-SAT and deterministic compilation</p>
+              <div class="project-links">
+                <a href="https://github.com/KRATSZ/BioRehearse" data-i18n="repoLink">Repository</a>
               </div>
+            </article>
+            <article class="project-card">
+              <p class="project-tag" data-i18n="p3Tag">Virtual lab · 3D preview</p>
+              <h3>MOSS-Lab</h3>
+              <p class="project-claim" data-i18n="p3Claim">A web AI agent with local Opentrons protocol simulation and interactive Flex 3D keyframe previews for checking protocols before using hardware.</p>
+              <p class="evidence" data-i18n="p3Evidence">Local Opentrons simulation · Flex 3D keyframes · DeepSeek Harness</p>
+              <div class="project-links">
+                <a href="https://github.com/KRATSZ/MOSS-Lab" data-i18n="repoLink">Repository</a>
+              </div>
+            </article>
+            <article class="project-card">
+              <p class="project-tag" data-i18n="p4Tag">Protein engineering assessment</p>
               <h3>CAPE</h3>
-              <p data-i18n="projectTwoText">
-                Critical assessment work for protein engineering, connecting
-                biological design problems with evaluation methods that can
-                support stronger model claims.
-              </p>
+              <p class="project-claim" data-i18n="p4Claim">The official repository for the Critical Assessment of Protein Engineering, a community challenge for evaluating protein design methods.</p>
+              <p class="evidence" data-i18n="p4Evidence">90+★ · official competition repository · ACS Synthetic Biology</p>
               <div class="project-links">
                 <a href="https://github.com/KRATSZ/CAPE-CriticalAssessmentofProteinEngineering" data-i18n="repoLink">Repository</a>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-meta">
-                <span data-i18n="projectThreeTag">Scientific tooling</span>
-                <span>03</span>
-              </div>
-              <h3>labscriptai-ot</h3>
-              <p data-i18n="projectThreeText">
-                Practical tooling around Opentrons and LabScript-AI workflows,
-                including integration surfaces that help agentic systems meet
-                real lab constraints.
-              </p>
-              <div class="project-links">
-                <a href="https://github.com/KRATSZ/labscriptai-ot" data-i18n="repoLink">Repository</a>
               </div>
             </article>
           </div>
@@ -151,80 +165,102 @@
       </section>
 
       <section class="section focus-band" id="focus" aria-labelledby="focus-title">
-        <div class="section-inner">
+        <div class="site-width">
           <div class="section-heading">
-            <p class="section-kicker" data-i18n="focusKicker">Research focus</p>
-            <h2 id="focus-title" data-i18n="focusTitle">Three areas that reinforce each other.</h2>
+            <h2 id="focus-title" data-i18n="focusTitle">Research focus</h2>
           </div>
           <div class="focus-grid">
             <article>
-              <span class="focus-index">A</span>
               <h3 data-i18n="focusOneTitle">AI for lab automation</h3>
-              <p data-i18n="focusOneText">
-                Converting experimental goals into executable protocols while
-                keeping equipment, safety, and validation in the loop.
-              </p>
+              <p data-i18n="focusOneText">Turning experimental goals into executable protocols while accounting for equipment, safety, and validation.</p>
             </article>
             <article>
-              <span class="focus-index">B</span>
               <h3 data-i18n="focusTwoTitle">Scientific agent workflows</h3>
-              <p data-i18n="focusTwoText">
-                Building agent systems that can plan, call tools, check outputs,
-                and leave useful evidence instead of only producing text.
-              </p>
+              <p data-i18n="focusTwoText">Building agents that can plan, call tools, check outputs, and record evidence of their work.</p>
             </article>
             <article>
-              <span class="focus-index">C</span>
-              <h3 data-i18n="focusThreeTitle">Protein engineering assessment</h3>
-              <p data-i18n="focusThreeText">
-                Studying evaluation problems in biological design where reliable
-                comparisons matter as much as new model ideas.
-              </p>
+              <h3 data-i18n="focusThreeTitle">Sim-to-real &amp; evaluation</h3>
+              <p data-i18n="focusThreeText">Building benchmarks and evaluation loops where reliable comparison — in simulation and on hardware — matters as much as new model ideas.</p>
             </article>
           </div>
         </div>
       </section>
 
-      <section class="section" id="notes" aria-labelledby="notes-title">
-        <div class="section-inner notes-layout">
+      <section class="section" id="papers" aria-labelledby="papers-title">
+        <div class="site-width">
           <div class="section-heading">
-            <p class="section-kicker" data-i18n="notesKicker">Selected updates</p>
-            <h2 id="notes-title" data-i18n="notesTitle">A lightweight place for public progress.</h2>
+            <p class="section-kicker" data-i18n="papersKicker">Publications</p>
+            <h2 id="papers-title" data-i18n="papersTitle">Peer-reviewed work and preprints.</h2>
           </div>
+          <ul class="papers-list" lang="en">
+            <li class="paper">
+              <span class="paper-role">Preprint · first author</span>
+              <p class="paper-title">Execution-aware agent harness for accessible and responsible synthetic biology automation</p>
+              <p class="paper-meta">bioRxiv v3 (2026) · <a href="https://www.biorxiv.org/content/10.1101/2025.09.30.679666v3">10.1101/2025.09.30.679666</a> · <a href="https://doi.org/10.5281/zenodo.22054311">Zenodo data</a></p>
+            </li>
+            <li class="paper">
+              <span class="paper-role">Co-author · fourth author</span>
+              <p class="paper-title">Programmable design of functional proteins from natural language</p>
+              <p class="paper-meta">Nature (2026) · <a href="https://doi.org/10.1038/s41586-026-11205-z">10.1038/s41586-026-11205-z</a></p>
+            </li>
+            <li class="paper">
+              <span class="paper-role">Contributing author</span>
+              <p class="paper-title">Democratizing protein language model training, sharing and collaboration</p>
+              <p class="paper-meta">Nature Biotechnology 44, 1628–1634 (2026) · <a href="https://doi.org/10.1038/s41587-025-02859-7">10.1038/s41587-025-02859-7</a></p>
+            </li>
+            <li class="paper">
+              <span class="paper-role">First author</span>
+              <p class="paper-title">MTPSol: Multimodal Twin Protein Solubility Prediction Architecture Based on Pretrained Models</p>
+              <p class="paper-meta">Journal of Chemical Information and Modeling (2025) · <a href="https://doi.org/10.1021/acs.jcim.5c00534">10.1021/acs.jcim.5c00534</a></p>
+            </li>
+            <li class="paper">
+              <span class="paper-role">First author</span>
+              <p class="paper-title">Large language model agents as experimental orchestrators in data-driven enzyme engineering</p>
+              <p class="paper-meta">Current Opinion in Biotechnology 96, 103376 (2025) · <a href="https://doi.org/10.1016/j.copbio.2025.103376">10.1016/j.copbio.2025.103376</a></p>
+            </li>
+            <li class="paper">
+              <span class="paper-role">Co-first author · listed second</span>
+              <p class="paper-title">Critical Assessment of Protein Engineering (CAPE): A Student Challenge on the Cloud</p>
+              <p class="paper-meta">ACS Synthetic Biology 13, 3782–3787 (2024) · <a href="https://doi.org/10.1021/acssynbio.4c00588">10.1021/acssynbio.4c00588</a></p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section notes-band" id="notes" aria-labelledby="notes-title">
+        <div class="site-width notes-layout">
+          <h2 id="notes-title" data-i18n="notesTitle">Selected updates</h2>
           <div class="updates">
             <article>
               <time datetime="2026">2026</time>
-              <h3 data-i18n="noteOneTitle">LabScript-AI authoring and evaluation</h3>
-              <p data-i18n="noteOneText">
-                Developing benchmark-backed workflows for AI-generated lab
-                protocols and practical Opentrons automation.
-              </p>
+              <div>
+                <h3 data-i18n="noteOneTitle">BioRehearse: executable digital rehearsal</h3>
+                <p data-i18n="noteOneText">Rehearsing registered biofoundry plans end-to-end.</p>
+              </div>
             </article>
             <article>
               <time datetime="2025">2025</time>
-              <h3 data-i18n="noteTwoTitle">Scientific agents and local tools</h3>
-              <p data-i18n="noteTwoText">
-                Exploring tool-using agents for research tasks, local automation,
-                and reproducible scientific work.
-              </p>
+              <div>
+                <h3 data-i18n="noteTwoTitle">LabScript-AI: sim-to-real, live recovery</h3>
+                <p data-i18n="noteTwoText">From authored protocols to a live Opentrons Flex, with filmed failure recovery.</p>
+              </div>
             </article>
             <article>
               <time datetime="2024">2024</time>
-              <h3 data-i18n="noteThreeTitle">Biology and model evaluation</h3>
-              <p data-i18n="noteThreeText">
-                Connecting biological questions with careful evaluation design
-                across protein engineering and related systems.
-              </p>
+              <div>
+                <h3 data-i18n="noteThreeTitle">CAPE: protein engineering assessment</h3>
+                <p data-i18n="noteThreeText">Building evaluation infrastructure for protein design.</p>
+              </div>
             </article>
           </div>
         </div>
       </section>
 
       <section class="section contact-band" id="contact" aria-labelledby="contact-title">
-        <div class="section-inner contact-layout">
-          <div>
+        <div class="site-width contact-layout">
+          <div class="section-heading">
             <p class="section-kicker" data-i18n="contactKicker">Contact</p>
-            <h2 id="contact-title" data-i18n="contactTitle">Open to research conversations and useful collaborations.</h2>
+            <h2 id="contact-title" data-i18n="contactTitle">Open to research collaborations.</h2>
           </div>
           <div class="contact-panel">
             <a href="mailto:gaoyuanbio@qq.com">
@@ -232,7 +268,7 @@
               <strong>gaoyuanbio@qq.com</strong>
             </a>
             <a href="https://github.com/KRATSZ">
-              <span data-i18n="contactGithubLabel">GitHub</span>
+              <span>GitHub</span>
               <strong>github.com/KRATSZ</strong>
             </a>
             <a href="https://github.com/KRATSZ?tab=repositories">
@@ -245,10 +281,10 @@
     </main>
 
     <footer class="site-footer">
-      <span>Gaoyuan / KRATSZ</span>
-      <span data-i18n="footerText">AI for biology and laboratory automation.</span>
+      <div class="site-width footer-inner">
+        <span data-i18n="heroEyebrow">Gaoyuan / KRATSZ</span>
+        <span data-i18n="footerText">AI that runs in the physical lab.</span>
+      </div>
     </footer>
-
-    <script src="script.js"></script>
   </body>
 </html>
