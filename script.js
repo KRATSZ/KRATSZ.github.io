@@ -1,5 +1,11 @@
 const dictionary = {
   en: {
+    skipLink: "Skip to content",
+    navLabel: "Sections",
+    githubLink: "GitHub",
+    portraitAlt: "Gaoyuan in front of snow-covered mountains",
+    labArtAlt: "Illustration of a liquid-handling robot and molecular structures",
+    mossLabAlt: "MOSS-Lab web console screenshot",
     navDemo: "Demo",
     navWork: "Projects",
     navFocus: "Focus",
@@ -7,7 +13,7 @@ const dictionary = {
     navNotes: "Updates",
     navContact: "Contact",
     heroEyebrow: "Gaoyuan / KRATSZ",
-    heroTitle: "I make AI agents run reliably in the physical lab.",
+    heroTitle: "Execution-aware Agents for Physical Lab Automation",
     heroCopy: "I build execution-aware agents that simulate first, then run on real liquid-handling robots — detecting and recovering from failures in the loop. Biology and protein engineering are my testbed.",
     heroDemo: "Watch the robot recover",
     heroWork: "Explore projects",
@@ -36,16 +42,17 @@ const dictionary = {
     workTitle: "Selected projects",
     p1Tag: "Flagship · sim-to-real",
     p1Claim: "An execution-aware agent harness that authors, simulates, and runs liquid-handling protocols — detecting and recovering from failures on a live Opentrons Flex.",
-    p1Evidence: "130+★ · bioRxiv v3 (first author) · filmed recovery on a real robot",
+    p1Evidence: "· bioRxiv v3 (first author) · filmed recovery on a real robot",
     p2Tag: "In progress · digital rehearsal",
     p2Claim: "An executable digital model that rehearses registered biofoundry plans — typed intent → method graph → schedule → liquid state → 3D replay.",
-    p2Evidence: "1,080 planning outcomes · 96 language requests · CP-SAT and deterministic compilation",
+    p2Outcomes: "planning outcomes",
+    p2Evidence: "language requests · CP-SAT and deterministic compilation",
     p3Tag: "Virtual lab · 3D preview",
     p3Claim: "A web AI agent with local Opentrons protocol simulation and interactive Flex 3D keyframe previews for checking protocols before using hardware.",
     p3Evidence: "Local Opentrons simulation · Flex 3D keyframes · DeepSeek Harness",
     p4Tag: "Protein engineering assessment",
     p4Claim: "The official repository for the Critical Assessment of Protein Engineering, a community challenge for evaluating protein design methods.",
-    p4Evidence: "90+★ · official competition repository · ACS Synthetic Biology",
+    p4Evidence: "· official competition repository · ACS Synthetic Biology",
     repoLink: "Repository",
     demoLink: "Web demo",
     preprintLink: "Preprint",
@@ -73,6 +80,12 @@ const dictionary = {
     footerText: "AI that runs in the physical lab.",
   },
   zh: {
+    skipLink: "跳到正文",
+    navLabel: "页面导航",
+    githubLink: "GitHub",
+    portraitAlt: "高源在雪山前的照片",
+    labArtAlt: "液体处理机器人与分子结构示意图",
+    mossLabAlt: "MOSS-Lab 网页控制台截图",
     navDemo: "演示",
     navWork: "项目",
     navFocus: "方向",
@@ -80,7 +93,7 @@ const dictionary = {
     navNotes: "进展",
     navContact: "联系",
     heroEyebrow: "高源 / KRATSZ",
-    heroTitle: "让 AI 智能体在真实实验室里可靠执行。",
+    heroTitle: "面向真实实验室自动化的执行感知智能体",
     heroCopy: "我构建执行感知的智能体：先仿真，再在真实液体处理机器人上运行，并在环内检测失败、自动恢复。生物与蛋白工程是我的试验场。",
     heroDemo: "看真机恢复",
     heroWork: "浏览项目",
@@ -109,16 +122,17 @@ const dictionary = {
     workTitle: "精选项目",
     p1Tag: "旗舰项目 · 仿真到真机",
     p1Claim: "执行感知的智能体框架，能够生成、仿真并运行液体处理协议，在 Opentrons Flex 真机上检测失败并恢复。",
-    p1Evidence: "130+★ · bioRxiv v3（一作）· 真机故障恢复录像",
+    p1Evidence: "· bioRxiv v3（一作）· 真机故障恢复录像",
     p2Tag: "进行中 · 数字预演",
     p2Claim: "可执行数字模型，预演已注册的生物铸造厂方案：类型化意图 → 方法图 → 调度 → 液体状态 → 3D 回放。",
-    p2Evidence: "1,080 组规划结果 · 96 条语言请求 · CP-SAT 与确定性编译",
+    p2Outcomes: "组规划结果",
+    p2Evidence: "条语言请求 · CP-SAT 与确定性编译",
     p3Tag: "虚拟实验室 · 3D 预演",
     p3Claim: "带本地 Opentrons 协议仿真和交互式 Flex 3D 关键帧预演的网页智能体，支持上机前验证协议。",
     p3Evidence: "本地 Opentrons 仿真 · Flex 3D 关键帧 · DeepSeek Harness",
     p4Tag: "蛋白工程评估",
     p4Claim: "CAPE 蛋白工程评估竞赛的官方仓库，为社区提供比较蛋白质设计方法的平台。",
-    p4Evidence: "90+★ · 官方竞赛仓库 · ACS Synthetic Biology",
+    p4Evidence: "· 官方竞赛仓库 · ACS Synthetic Biology",
     repoLink: "代码仓库",
     demoLink: "在线 Demo",
     preprintLink: "预印本",
@@ -157,6 +171,13 @@ function setLanguage(lang) {
     const text = copy[element.dataset.i18n];
     if (text) element.textContent = text;
   });
+  for (const attribute of ["alt", "aria-label"]) {
+    const binding = `data-i18n-${attribute}`;
+    document.querySelectorAll(`[${binding}]`).forEach((element) => {
+      const text = copy[element.getAttribute(binding)];
+      if (text) element.setAttribute(attribute, text);
+    });
+  }
   languageButtons.forEach((button) => {
     button.setAttribute("aria-pressed", String(button.dataset.lang === language));
   });

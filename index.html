@@ -5,30 +5,34 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Gaoyuan / KRATSZ — execution-aware agents for real lab automation</title>
     <meta name="description" content="I make AI agents run reliably in the physical lab — simulating first, then running on real liquid-handling robots, with biology as the testbed." />
-    <meta name="theme-color" content="#ffffff" />
+    <meta name="theme-color" content="#fafafa" />
     <meta property="og:title" content="Gaoyuan / KRATSZ — execution-aware agents for real lab automation" />
     <meta property="og:description" content="I make AI agents run reliably in the physical lab — simulating first, then running on real liquid-handling robots, with biology as the testbed." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://kratsz.github.io/" />
-    <meta property="og:image" content="https://kratsz.github.io/assets/hero-lab-ai.png" />
+    <meta property="og:image" content="https://kratsz.github.io/assets/hero-lab-ai.webp" />
     <link rel="canonical" href="https://kratsz.github.io/" />
     <link rel="icon" href="assets/avatar.png" />
-    <link rel="stylesheet" href="styles.css?v=20261123" />
-    <script src="script.js?v=20261123" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&amp;family=JetBrains+Mono:wght@400..600&amp;family=Noto+Sans+SC:wght@400..700&amp;family=Source+Serif+4:wght@400..700&amp;display=swap" />
+    <link rel="stylesheet" href="styles.css?v=20261124" />
+    <script src="script.js?v=20261124" defer></script>
   </head>
   <body>
+    <a class="skip-link" href="#top" data-i18n="skipLink">Skip to content</a>
     <header class="site-header">
       <div class="site-width header-inner">
         <a class="brand" href="#top">
           <img src="assets/avatar.png" width="36" height="36" alt="" />
           <span>KRATSZ</span>
         </a>
-        <nav class="nav-links" aria-label="Sections">
+        <nav class="nav-links" aria-label="Sections" data-i18n-aria-label="navLabel">
           <a href="#demo" data-i18n="navDemo">Demo</a>
           <a href="#work" data-i18n="navWork">Projects</a>
-          <a class="nav-secondary" href="#focus" data-i18n="navFocus">Focus</a>
+          <a href="#focus" data-i18n="navFocus">Focus</a>
           <a href="#papers" data-i18n="navPapers">Papers</a>
-          <a class="nav-secondary" href="#notes" data-i18n="navNotes">Updates</a>
+          <a href="#notes" data-i18n="navNotes">Updates</a>
           <a href="#contact" data-i18n="navContact">Contact</a>
         </nav>
         <div class="language-toggle" role="group" aria-label="Language / 语言">
@@ -38,19 +42,24 @@
       </div>
     </header>
 
-    <main id="top">
+    <main id="top" tabindex="-1">
       <section class="hero site-width" aria-labelledby="hero-title">
         <div class="hero-content">
-          <p class="eyebrow" data-i18n="heroEyebrow">Gaoyuan / KRATSZ</p>
-          <h1 id="hero-title" data-i18n="heroTitle">I make AI agents run reliably in the physical lab.</h1>
+          <h1 id="hero-title" data-i18n="heroEyebrow">Gaoyuan / KRATSZ</h1>
+          <p class="hero-position" data-i18n="heroTitle">Execution-aware Agents for Physical Lab Automation</p>
           <p class="hero-copy" data-i18n="heroCopy">I build execution-aware agents that simulate first, then run on real liquid-handling robots — detecting and recovering from failures in the loop. Biology and protein engineering are my testbed.</p>
           <div class="actions hero-actions">
             <a class="button primary" href="#demo" data-i18n="heroDemo">Watch the robot recover</a>
             <a class="button secondary" href="#work" data-i18n="heroWork">Explore projects</a>
+            <a class="button secondary" href="mailto:gaoyuanbio@qq.com" data-i18n="contactEmailLabel">Email</a>
+            <a class="button secondary" href="https://github.com/KRATSZ" data-i18n="githubLink">GitHub</a>
           </div>
           <p class="hero-trust" data-i18n="heroTrust">Nature (co-author) · LabScript-AI 130+★ · First-author work in JCIM and Current Opinion in Biotechnology</p>
         </div>
-        <img class="hero-image" src="assets/hero-lab-ai.webp" width="1360" height="765" alt="" fetchpriority="high" />
+        <picture class="hero-portrait">
+          <source srcset="assets/profile.webp" type="image/webp" />
+          <img src="assets/profile.jpg" width="800" height="800" alt="Gaoyuan in front of snow-covered mountains" data-i18n-alt="portraitAlt" fetchpriority="high" />
+        </picture>
       </section>
 
       <section class="facts-band site-width" aria-label="Profile summary">
@@ -88,9 +97,11 @@
             <figure class="demo-media">
               <video controls playsinline preload="none" width="960" height="522" poster="assets/live-flex-tip-recovery.webp" aria-labelledby="demo-caption">
                 <source src="assets/live-flex-tip-recovery.mp4" type="video/mp4" />
-                <a href="https://github.com/KRATSZ/LabScript-AI#live-flex-recovery" data-i18n="demoFallback">Watch the recovery recording on GitHub</a>
               </video>
-              <figcaption id="demo-caption" data-i18n="demoCaption">Tip-pickup failure on the Flex. Left: paused without runtime perception. Right: LabScript-AI detects the failure and recovers.</figcaption>
+              <figcaption id="demo-caption">
+                <span data-i18n="demoCaption">Tip-pickup failure on the Flex. Left: paused without runtime perception. Right: LabScript-AI detects the failure and recovers.</span>
+              </figcaption>
+              <a class="recording-link" href="https://github.com/KRATSZ/LabScript-AI#live-flex-recovery" data-i18n="demoFallback">Watch the recovery recording on GitHub</a>
             </figure>
             <div class="demo-steps">
               <ol>
@@ -122,42 +133,52 @@
             <h2 id="work-title" data-i18n="workTitle">Selected projects</h2>
           </div>
           <div class="project-grid">
-            <article class="project-card featured">
-              <p class="project-tag" data-i18n="p1Tag">Flagship · sim-to-real</p>
-              <h3>LabScript-AI</h3>
-              <p class="project-claim" data-i18n="p1Claim">An execution-aware agent harness that authors, simulates, and runs liquid-handling protocols — detecting and recovering from failures on a live Opentrons Flex.</p>
-              <p class="evidence" data-i18n="p1Evidence">130+★ · bioRxiv v3 (first author) · filmed recovery on a real robot</p>
-              <div class="project-links">
-                <a href="https://github.com/KRATSZ/LabScript-AI" data-i18n="repoLink">Repository</a>
-                <a href="https://labscriptai.cn/" data-i18n="demoLink">Web demo</a>
-                <a href="https://www.biorxiv.org/content/10.1101/2025.09.30.679666v3" data-i18n="preprintLink">Preprint</a>
+            <article class="project-card">
+              <img class="project-media" src="assets/hero-lab-ai.webp" width="1360" height="765" alt="Illustration of a liquid-handling robot and molecular structures" data-i18n-alt="labArtAlt" loading="lazy" />
+              <div class="project-content">
+                <h3>LabScript-AI</h3>
+                <p class="project-tag" data-i18n="p1Tag">Flagship · sim-to-real</p>
+                <p class="project-claim" data-i18n="p1Claim">An execution-aware agent harness that authors, simulates, and runs liquid-handling protocols — detecting and recovering from failures on a live Opentrons Flex.</p>
+                <p class="evidence"><strong>130+★</strong> <span data-i18n="p1Evidence">· bioRxiv v3 (first author) · filmed recovery on a real robot</span></p>
+                <div class="actions project-links">
+                  <a class="button secondary" href="https://github.com/KRATSZ/LabScript-AI" data-i18n="repoLink">Repository</a>
+                  <a class="button secondary" href="https://labscriptai.cn/" data-i18n="demoLink">Web demo</a>
+                  <a class="button secondary" href="https://www.biorxiv.org/content/10.1101/2025.09.30.679666v3" data-i18n="preprintLink">Preprint</a>
+                </div>
+              </div>
+            </article>
+            <article class="project-card project-card--text">
+              <div class="project-content">
+                <h3>BioRehearse</h3>
+                <p class="project-tag" data-i18n="p2Tag">In progress · digital rehearsal</p>
+                <p class="project-claim" data-i18n="p2Claim">An executable digital model that rehearses registered biofoundry plans — typed intent → method graph → schedule → liquid state → 3D replay.</p>
+                <p class="evidence"><strong>1,080</strong> <span data-i18n="p2Outcomes">planning outcomes</span> · <strong>96</strong> <span data-i18n="p2Evidence">language requests · CP-SAT and deterministic compilation</span></p>
+                <div class="actions project-links">
+                  <a class="button secondary" href="https://github.com/KRATSZ/BioRehearse" data-i18n="repoLink">Repository</a>
+                </div>
               </div>
             </article>
             <article class="project-card">
-              <p class="project-tag" data-i18n="p2Tag">In progress · digital rehearsal</p>
-              <h3>BioRehearse</h3>
-              <p class="project-claim" data-i18n="p2Claim">An executable digital model that rehearses registered biofoundry plans — typed intent → method graph → schedule → liquid state → 3D replay.</p>
-              <p class="evidence" data-i18n="p2Evidence">1,080 planning outcomes · 96 language requests · CP-SAT and deterministic compilation</p>
-              <div class="project-links">
-                <a href="https://github.com/KRATSZ/BioRehearse" data-i18n="repoLink">Repository</a>
+              <img class="project-media" src="assets/moss-lab-console.webp" width="1280" height="640" alt="MOSS-Lab web console screenshot" data-i18n-alt="mossLabAlt" loading="lazy" />
+              <div class="project-content">
+                <h3>MOSS-Lab</h3>
+                <p class="project-tag" data-i18n="p3Tag">Virtual lab · 3D preview</p>
+                <p class="project-claim" data-i18n="p3Claim">A web AI agent with local Opentrons protocol simulation and interactive Flex 3D keyframe previews for checking protocols before using hardware.</p>
+                <p class="evidence" data-i18n="p3Evidence">Local Opentrons simulation · Flex 3D keyframes · DeepSeek Harness</p>
+                <div class="actions project-links">
+                  <a class="button secondary" href="https://github.com/KRATSZ/MOSS-Lab" data-i18n="repoLink">Repository</a>
+                </div>
               </div>
             </article>
-            <article class="project-card">
-              <p class="project-tag" data-i18n="p3Tag">Virtual lab · 3D preview</p>
-              <h3>MOSS-Lab</h3>
-              <p class="project-claim" data-i18n="p3Claim">A web AI agent with local Opentrons protocol simulation and interactive Flex 3D keyframe previews for checking protocols before using hardware.</p>
-              <p class="evidence" data-i18n="p3Evidence">Local Opentrons simulation · Flex 3D keyframes · DeepSeek Harness</p>
-              <div class="project-links">
-                <a href="https://github.com/KRATSZ/MOSS-Lab" data-i18n="repoLink">Repository</a>
-              </div>
-            </article>
-            <article class="project-card">
-              <p class="project-tag" data-i18n="p4Tag">Protein engineering assessment</p>
-              <h3>CAPE</h3>
-              <p class="project-claim" data-i18n="p4Claim">The official repository for the Critical Assessment of Protein Engineering, a community challenge for evaluating protein design methods.</p>
-              <p class="evidence" data-i18n="p4Evidence">90+★ · official competition repository · ACS Synthetic Biology</p>
-              <div class="project-links">
-                <a href="https://github.com/KRATSZ/CAPE-CriticalAssessmentofProteinEngineering" data-i18n="repoLink">Repository</a>
+            <article class="project-card project-card--text">
+              <div class="project-content">
+                <h3>CAPE</h3>
+                <p class="project-tag" data-i18n="p4Tag">Protein engineering assessment</p>
+                <p class="project-claim" data-i18n="p4Claim">The official repository for the Critical Assessment of Protein Engineering, a community challenge for evaluating protein design methods.</p>
+                <p class="evidence"><strong>90+★</strong> <span data-i18n="p4Evidence">· official competition repository · ACS Synthetic Biology</span></p>
+                <div class="actions project-links">
+                  <a class="button secondary" href="https://github.com/KRATSZ/CAPE-CriticalAssessmentofProteinEngineering" data-i18n="repoLink">Repository</a>
+                </div>
               </div>
             </article>
           </div>
@@ -196,32 +217,32 @@
             <li class="paper">
               <span class="paper-role">Preprint · first author</span>
               <p class="paper-title">Execution-aware agent harness for accessible and responsible synthetic biology automation</p>
-              <p class="paper-meta">bioRxiv v3 (2026) · <a href="https://www.biorxiv.org/content/10.1101/2025.09.30.679666v3">10.1101/2025.09.30.679666</a> · <a href="https://doi.org/10.5281/zenodo.22054311">Zenodo data</a></p>
+              <p class="paper-meta"><span class="paper-venue">bioRxiv</span> v3 (2026) · <a href="https://www.biorxiv.org/content/10.1101/2025.09.30.679666v3">10.1101/2025.09.30.679666</a> · <a href="https://doi.org/10.5281/zenodo.22054311">Zenodo data</a></p>
             </li>
             <li class="paper">
               <span class="paper-role">Co-author · fourth author</span>
               <p class="paper-title">Programmable design of functional proteins from natural language</p>
-              <p class="paper-meta">Nature (2026) · <a href="https://doi.org/10.1038/s41586-026-11205-z">10.1038/s41586-026-11205-z</a></p>
+              <p class="paper-meta"><span class="paper-venue">Nature</span> (2026) · <a href="https://doi.org/10.1038/s41586-026-11205-z">10.1038/s41586-026-11205-z</a></p>
             </li>
             <li class="paper">
               <span class="paper-role">Contributing author</span>
               <p class="paper-title">Democratizing protein language model training, sharing and collaboration</p>
-              <p class="paper-meta">Nature Biotechnology 44, 1628–1634 (2026) · <a href="https://doi.org/10.1038/s41587-025-02859-7">10.1038/s41587-025-02859-7</a></p>
+              <p class="paper-meta"><span class="paper-venue">Nature Biotechnology</span> 44, 1628–1634 (2026) · <a href="https://doi.org/10.1038/s41587-025-02859-7">10.1038/s41587-025-02859-7</a></p>
             </li>
             <li class="paper">
               <span class="paper-role">First author</span>
               <p class="paper-title">MTPSol: Multimodal Twin Protein Solubility Prediction Architecture Based on Pretrained Models</p>
-              <p class="paper-meta">Journal of Chemical Information and Modeling (2025) · <a href="https://doi.org/10.1021/acs.jcim.5c00534">10.1021/acs.jcim.5c00534</a></p>
+              <p class="paper-meta"><span class="paper-venue">Journal of Chemical Information and Modeling</span> (2025) · <a href="https://doi.org/10.1021/acs.jcim.5c00534">10.1021/acs.jcim.5c00534</a></p>
             </li>
             <li class="paper">
               <span class="paper-role">First author</span>
               <p class="paper-title">Large language model agents as experimental orchestrators in data-driven enzyme engineering</p>
-              <p class="paper-meta">Current Opinion in Biotechnology 96, 103376 (2025) · <a href="https://doi.org/10.1016/j.copbio.2025.103376">10.1016/j.copbio.2025.103376</a></p>
+              <p class="paper-meta"><span class="paper-venue">Current Opinion in Biotechnology</span> 96, 103376 (2025) · <a href="https://doi.org/10.1016/j.copbio.2025.103376">10.1016/j.copbio.2025.103376</a></p>
             </li>
             <li class="paper">
               <span class="paper-role">Co-first author · listed second</span>
               <p class="paper-title">Critical Assessment of Protein Engineering (CAPE): A Student Challenge on the Cloud</p>
-              <p class="paper-meta">ACS Synthetic Biology 13, 3782–3787 (2024) · <a href="https://doi.org/10.1021/acssynbio.4c00588">10.1021/acssynbio.4c00588</a></p>
+              <p class="paper-meta"><span class="paper-venue">ACS Synthetic Biology</span> 13, 3782–3787 (2024) · <a href="https://doi.org/10.1021/acssynbio.4c00588">10.1021/acssynbio.4c00588</a></p>
             </li>
           </ul>
         </div>
@@ -268,7 +289,7 @@
               <strong>gaoyuanbio@qq.com</strong>
             </a>
             <a href="https://github.com/KRATSZ">
-              <span>GitHub</span>
+              <span data-i18n="githubLink">GitHub</span>
               <strong>github.com/KRATSZ</strong>
             </a>
             <a href="https://github.com/KRATSZ?tab=repositories">
