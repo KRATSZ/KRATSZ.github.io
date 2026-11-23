@@ -218,15 +218,40 @@ section[id] { scroll-margin-top: 1rem; }
   border-radius: 12px;
   background: var(--surface);
 }
-.project-card--text { grid-template-columns: minmax(0, 1fr); }
+.project-card--text, .project-card--figures { grid-template-columns: minmax(0, 1fr); }
 .project-media {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+.project-figures {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.project-figure-link { display: block; font-size: .84rem; }
+.project-figure-link img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+.project-figure-link span { display: inline-block; margin-top: .4rem; }
+.project-demo { grid-column: 1 / -1; min-width: 0; }
+.project-demo video {
   width: 100%;
   height: auto;
   aspect-ratio: 16 / 9;
   border-radius: 8px;
-  object-fit: cover;
+  background: var(--ink);
 }
-.project-media[data-i18n-alt="mossLabAlt"] { aspect-ratio: 2 / 1; }
+.project-demo figcaption, .project-figures figcaption {
+  margin-top: .4rem;
+  color: var(--muted);
+  font-size: .84rem;
+}
 .project-content h3 { font-size: clamp(1.6rem, 2.7vw, 2.15rem); }
 .project-tag {
   display: inline-block;
@@ -328,11 +353,12 @@ section[id] { scroll-margin-top: 1rem; }
     border-top: 1px solid var(--line);
   }
   .nav-links a { min-height: 36px; }
-  .hero, .intro-grid, .demo-grid, .project-card, .focus-grid, .notes-layout, .contact-layout { grid-template-columns: 1fr; }
+  .hero, .intro-grid, .demo-grid, .focus-grid, .notes-layout, .contact-layout { grid-template-columns: 1fr; }
   .hero { gap: 1.5rem; padding-top: 2.3rem; }
   .hero-portrait { max-width: 360px; }
   .quick-facts { grid-template-columns: 1fr; }
   .quick-facts > div { padding: .75rem 1rem; }
   .quick-facts > div + div { border-inline-start: 0; border-top: 1px solid var(--line); }
+  .project-card, .project-figures { grid-template-columns: minmax(0, 1fr); }
   .project-card { align-items: start; }
 }

@@ -16,8 +16,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&amp;family=JetBrains+Mono:wght@400..600&amp;family=Noto+Sans+SC:wght@400..700&amp;family=Source+Serif+4:wght@400..700&amp;display=swap" />
-    <link rel="stylesheet" href="styles.css?v=20261124" />
-    <script src="script.js?v=20261124" defer></script>
+    <link rel="stylesheet" href="styles.css?v=788902b3e2b7" />
+    <script src="script.js?v=1c26674a8436" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#top" data-i18n="skipLink">Skip to content</a>
@@ -134,7 +134,10 @@
           </div>
           <div class="project-grid">
             <article class="project-card">
-              <img class="project-media" src="assets/hero-lab-ai.webp" width="1360" height="765" alt="Illustration of a liquid-handling robot and molecular structures" data-i18n-alt="labArtAlt" loading="lazy" />
+              <a class="project-figure-link" href="assets/labscript-ai-nsr-figure-1.png" target="_blank" rel="noopener">
+                <img src="assets/labscript-ai-nsr-figure-1.png" width="1386" height="1065" alt="LabScript-AI overview, NSR Figure 1" data-i18n-alt="labArtAlt" loading="lazy" decoding="async" />
+                <span data-i18n="openFullSizeImage">Open full-size image</span>
+              </a>
               <div class="project-content">
                 <h3>LabScript-AI</h3>
                 <p class="project-tag" data-i18n="p1Tag">Flagship · sim-to-real</p>
@@ -146,8 +149,14 @@
                   <a class="button secondary" href="https://www.biorxiv.org/content/10.1101/2025.09.30.679666v3" data-i18n="preprintLink">Preprint</a>
                 </div>
               </div>
+              <figure class="project-demo">
+                <video controls playsinline preload="none" width="1920" height="1080" poster="assets/labscript-ai-demo-en-90s-poster.jpg" aria-labelledby="labscript-demo-caption">
+                  <source src="assets/labscript-ai-demo-en-90s-v8.mp4" type="video/mp4" />
+                </video>
+                <figcaption id="labscript-demo-caption" data-i18n="labscriptDemoCaption">90-second English demo of LabScript-AI, including Heater-Shaker control.</figcaption>
+              </figure>
             </article>
-            <article class="project-card project-card--text">
+            <article class="project-card project-card--figures">
               <div class="project-content">
                 <h3>BioRehearse</h3>
                 <p class="project-tag" data-i18n="p2Tag">In progress · digital rehearsal</p>
@@ -157,9 +166,25 @@
                   <a class="button secondary" href="https://github.com/KRATSZ/BioRehearse" data-i18n="repoLink">Repository</a>
                 </div>
               </div>
+              <div class="project-figures">
+                <figure>
+                  <a class="project-figure-link" href="assets/biorehearse-figure-1.png" target="_blank" rel="noopener">
+                    <img src="assets/biorehearse-figure-1.png" width="2834" height="2803" alt="BioRehearse Figure 1" data-i18n-alt="bioRehearseFigureAlt" loading="lazy" decoding="async" />
+                    <span data-i18n="openFullSizeImage">Open full-size image</span>
+                  </a>
+                  <figcaption data-i18n="bioRehearseFigureCaption">Figure 1</figcaption>
+                </figure>
+                <figure>
+                  <a class="project-figure-link" href="assets/biorehearse-supplementary-figure-7.png" target="_blank" rel="noopener">
+                    <img src="assets/biorehearse-supplementary-figure-7.png" width="2521" height="1805" alt="BioRehearse Supplementary Figure 7" data-i18n-alt="bioRehearseSupplementaryAlt" loading="lazy" decoding="async" />
+                    <span data-i18n="openFullSizeImage">Open full-size image</span>
+                  </a>
+                  <figcaption data-i18n="bioRehearseSupplementaryCaption">Supplementary Figure 7</figcaption>
+                </figure>
+              </div>
             </article>
             <article class="project-card">
-              <img class="project-media" src="assets/moss-lab-console.webp" width="1280" height="640" alt="MOSS-Lab web console screenshot" data-i18n-alt="mossLabAlt" loading="lazy" />
+              <img class="project-media" src="assets/moss-lab-opentrons-flex.jpg" width="1875" height="1875" alt="Opentrons Flex liquid-handling robot on a lab bench" data-i18n-alt="mossLabAlt" loading="lazy" />
               <div class="project-content">
                 <h3>MOSS-Lab</h3>
                 <p class="project-tag" data-i18n="p3Tag">Virtual lab · 3D preview</p>
